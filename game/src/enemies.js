@@ -34,7 +34,7 @@ export const ELITES = [
     [curse('soaked', 2), atk(13), atk(5, 3), blk(14)], 'She collects ships that owe her.'),
 ];
 
-export const BOSS = E('cartographer', 'The Sunken Cartographer', 152, 'boss', 255,
+export const BOSS = E('cartographer', 'The Sunken Cartographer', 172, 'boss', 255,
   [atk(14), curse('soaked', 2), atk(8, 2), buff(3), atk(24), blk(20)],
   'He mapped the drowning. Now he is finishing the atlas — with you in it.');
 

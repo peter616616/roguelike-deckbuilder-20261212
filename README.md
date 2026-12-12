@@ -69,8 +69,8 @@ Deterministic scenes for screenshots: `index.html?seed=7&shot=combat`
   `combat.js` (turn rules), `rooms.js` (shop/rest/events/rewards),
   `render.js` (one function per screen), `input.js`, `audio.js`
   (WebAudio-synthesised sound, no audio files), `shots.js`, `main.js`.
-- **Balance was bot-tested.** A greedy automated player wins roughly 4 runs in
-  10 and reaches the boss in most of them; the boss is the wall, as it should be.
+- **Balance was bot-tested.** A greedy automated player reaches the boss in
+  most runs and wins about half of them; the boss is the wall, as it should be.
 
 ## Hand-in
 
